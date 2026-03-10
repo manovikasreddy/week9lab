@@ -1,0 +1,32 @@
+:root {
+  --app-gap: 32px;
+}
+
+.app {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--app-gap);
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 18px;
+}
+
+.title {
+  font-size: 2.6rem;
+  color: var(--primary-dark);
+  margin: 0;
+  line-height: 1.1;
+  text-align: center;
+}
+
+@media (min-width: 960px) {
+  .app {
+    grid-template-columns: 1fr 320px;
+    align-items: start;
+  }
+
+  .title {
+    grid-column: 1 / -1;
+    text-align: left;
+  }
+}
