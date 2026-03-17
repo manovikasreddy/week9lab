@@ -36,7 +36,7 @@ return(
 
 <div className="app">
 
-<h1 className="title">React Testing Store</h1>
+<h1 className="title">Testing Store</h1>
 
 <ProductList products={products} addToCart={addToCart}/>
 
